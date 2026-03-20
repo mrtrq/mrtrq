@@ -1,15 +1,14 @@
 ## Hi there, I'm Tarreq! 👋
 
-Welcome to my corner of the internet! I have completed my Bachelor's degree program in Computer Science from the University of Indonesia. Other than code, you will find me photographing and stargazing.
+Welcome to my corner of the internet! I have graduated from Universitas Indonesia with a Bachelor's degree in computer science. Currently I am a software engineer at a consulting company. I am interested in multidisciplinary studies, namely remote sensing. Other than coding, you will find me photographing and stargazing. Reach me out and let's create something with purpose
 
 ---
 
 ## Contact
 
 ---
-- Personal Website: [mrtrq.github.io/](https://mrtrq.github.io/)
-- email: (my_first_name).(my_middle_name)[at]ui.ac.id
-
+- Personal Website: [mrtrq.github.io/](https://mrtrq.github.io/) || [tarreq.netlify.app](https://tarreq.netlify.app/)
+- email: tarreq {dot} maulana {at} gmail.com
 
 <!--
 **mrtrq/mrtrq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
